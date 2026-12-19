@@ -18,10 +18,6 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-## Usage
-
-TODO
-
 ## Phase trajectories of covariance matrices (versions 4.0 / 5.0 / 6.0)
 
 This directory holds the modular phase-trajectory experiments (Riemannian geometry on SPD matrices).
