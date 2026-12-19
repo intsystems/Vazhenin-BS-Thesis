@@ -35,4 +35,4 @@
 
 # Демонстрация работы
 
-Код со всеми проведенными вычислительными экспериментами [здесь](<https://github.com/intsystems/Kiselev-BS-Thesis/blob/master/code/main.ipynb>).
+Код со всеми проведенными вычислительными экспериментами [здесь](<https://github.com/intsystems/Vazhenin-BS-Thesis/tree/master/code>).
